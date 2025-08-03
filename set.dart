@@ -1,0 +1,1 @@
+//same as list ,but no duplicate elements,also to convert list into set we can use ,a.toSet() function
